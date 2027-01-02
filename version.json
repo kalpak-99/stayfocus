@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.0.4",
+  "latest_version": "1.0.6",
   "apk_url": "https://www.stayfocus.in/app-debug.apk",
-  "release_notes": "StayFocus v1.0.4: New Carbon & Warm Gold dark theme, YouTube-style Downloads screen, compact Profile header, Live Study Ranks leaderboard tab, App Blocker for distracting apps, Pomodoro completion alarm, duplicate-key crash fix, and 5,000 more verified study channels (43,084 total unique channels). Installs directly over your existing StayFocus app without losing data."
+  "release_notes": "StayFocus v1.0.6: Crisp YouTube-style black & white theme (while keeping Olive Focus timer, glowing light-green App Blocker, gold Trophy & WhatsApp green), full progressive playlist loading with real uploader names, durations & view counts, redesigned Playlist screen (removed Google Account badge), inline playlist search, Android Picture-in-Picture, smoother H.264 playback (even during calls), custom player controls, animated App Blocker permission guides, and 43,084 verified study channels. Installs directly over your existing StayFocus app without losing data."
 }
